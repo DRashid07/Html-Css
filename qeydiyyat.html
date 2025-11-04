@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qeydiyyat | JordanLab</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .auth-section {
+      max-width: 1100px;
+      margin: 80px auto 120px;
+      padding: 0 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .auth-wrapper {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 48px;
+      display: grid;
+      gap: 20px;
+      width: min(100%, 420px);
+    }
+
+    .auth-header {
+      display: grid;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .auth-header p {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .auth-wrapper label {
+      display: grid;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .auth-wrapper input[type="text"],
+    .auth-wrapper input[type="email"],
+    .auth-wrapper input[type="password"] {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--text);
+    }
+
+    .auth-wrapper input::placeholder {
+      color: var(--muted);
+    }
+
+    .terms {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .terms input {
+      margin-top: 4px;
+    }
+
+    .form-actions {
+      display: grid;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .form-actions p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .form-actions a {
+      color: var(--accent);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">Jordan<span>Lab</span></div>
+    <nav class="nav">
+      <a href="index.html#hero">&#399;sas s&#601;hif&#601;</a>
+      <a href="index.html#services">Populyar m&#601;hsullar</a>
+      <a href="index.html#about">Haqq&#305;m&#305;zda</a>
+      <a href="index.html#contact">&#399;laq&#601;</a>
+    </nav>
+    <a class="primary-btn" href="index.html">Geri d&#246;n</a>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <form class="auth-wrapper" action="#" method="post">
+        <div class="auth-header">
+          <span class="badge">Yeni hesab</span>
+          <h1>JordanLab ail&#601;sin&#601; qo&#351;ulun</h1>
+          <p>Limitli burax&#305;l&#305;&#351;lardan ilk x&#601;b&#601;rdar olmaq &#252;&#231;&#252;n qeydiyyatdan ke&#231;in.</p>
+        </div>
+
+        <label>
+          <span>Ad v&#601; soyad</span>
+          <input type="text" name="name" placeholder="Ad&#305;n&#305;z&#305; daxil edin" required>
+        </label>
+
+        <label>
+          <span>E-po&#231;t &#252;nvan&#305;</span>
+          <input type="email" name="email" placeholder="example@mail.com" required>
+        </label>
+
+        <label>
+          <span>&#350;ifr&#601;</span>
+          <input type="password" name="password" placeholder="&#350;ifr&#601;nizi daxil edin" required>
+        </label>
+
+        <label>
+          <span>&#350;ifr&#601; (t&#601;krar)</span>
+          <input type="password" name="confirm_password" placeholder="&#350;ifr&#601;nizi t&#601;sdiq edin" required>
+        </label>
+
+        <label class="terms">
+          <input type="checkbox" name="terms" required>
+          <span>M&#601;n istifad&#601; &#351;&#601;rtl&#601;rini q&#601;bul edir&#601;m.</span>
+        </label>
+
+        <div class="form-actions">
+          <button class="primary-btn" type="submit">Qeydiyyatdan ke&#231;</button>
+          <p>Art&#305;q hesab&#305;n&#305;z var? <a href="#">Daxil olun</a></p>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
